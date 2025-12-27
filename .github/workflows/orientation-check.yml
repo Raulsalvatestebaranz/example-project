@@ -1,0 +1,26 @@
+name: Orientation Check (Advisory)
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  sbs-doctor:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+
+      - name: Checkout Capsule
+        uses: actions/checkout@v4
+        with:
+          repository: your-org/semantic-behavioral-systems-capsule
+          path: semantic-behavioral-systems-capsule
+
+      - name: Run SBS Doctor (advisory)
+        shell: bash
+        run: |
+          echo "Running SBS Doctor in advisory mode"
+          pwsh semantic-behavioral-systems-capsule/BIN/sbs-doctor.ps1 || true
+          echo "Orientation check completed (no enforcement)"
