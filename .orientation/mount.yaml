@@ -1,0 +1,11 @@
+# Orientation Mount
+# Declares where the Semantic–Behavioral Systems Capsule is located.
+
+capsule:
+  name: semantic-behavioral-systems-capsule
+  location: ../Semantic–Behavioral-Systems-Capsule
+  version: v0.1.0
+
+notes: >
+  This project opts into the Capsule for semantic orientation only.
+  The Capsule does not execute, enforce, or configure this project.

@@ -1,0 +1,10 @@
+{
+    "yaml.schemas": {
+        "../Semantic–Behavioral-Systems-Capsule/SCHEMAS/noesis-profile.schema.json": [
+            ".orientation/profile.yaml"
+        ],
+        "../Semantic–Behavioral-Systems-Capsule/SCHEMAS/orientation-mount.schema.json": [
+            ".orientation/mount.yaml"
+        ]
+    }
+}

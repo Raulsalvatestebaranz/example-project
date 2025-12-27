@@ -1,0 +1,8 @@
+# Orientation Profile Selection
+
+profile: default
+
+notes: >
+  This project uses the default NOESIS profile.
+  Responsibility remains human.
+  Automation is permitted only within declared constraints.
